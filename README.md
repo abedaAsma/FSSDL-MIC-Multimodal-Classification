@@ -17,3 +17,21 @@ Key Contributions
 • Fuzziness-Based Sample Selection: Quantifies prediction uncertainty (fuzziness) to filter out noisy pseudo-labels and select informative unlabeled samples.
 
 • Unimodal Inference Efficiency: Demonstrates that multimodal semi-supervised training boosts classification accuracy on PASCAL VOC 2007 and Flickr—even when the final deployed model relies solely on unimodal image inputs.
+
+
+Citation
+
+If you find this repository helpful in your research, please cite:
+
+bibtex
+@inproceedings{asma2023fuzziness,
+  title={Fuzziness Based Semi-supervised Deep Learning for Multimodal Image Classification},
+  author={Asma, Abeda and Mostafa, Dilshad Noor and Akter, Koli and Mahmud, Mufti and Patwary, Muhammed J. A.},
+  booktitle={Machine Intelligence and Emerging Technologies},
+  pages={91--105},
+  year={2023},
+  publisher={Springer}
+}
+
+
+
